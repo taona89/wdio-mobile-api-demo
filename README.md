@@ -362,6 +362,10 @@ Each of these was observed against the public host. Those a test covers are decl
 - Stored data is normalised: names are trimmed, prices truncated with `parseInt`, dates reformatted as `YYYY-MM-DD` in the server's time zone. The payload builder sends canonical values so "response equals request" is exact. A server running west of UTC would shift dates back a day, and these tests would report it.
 - The public host resets its data periodically and anyone can delete bookings with the published admin credentials, so a test may very rarely see its booking vanish. Cleanup tolerates "already gone".
 
+## License
+
+[MIT](LICENSE)
+
 ## Credits
 
 The page-object layout (an `AppPage` base keyed on the app's `<Name>-screen` ids, plus `TabBar` and `NativeAlert` components) is adapted from WebdriverIO's [appium-boilerplate](https://github.com/webdriverio/appium-boilerplate). Differences here: WebdriverIO 10 and Appium 3, a Cucumber BDD layer, exact title-and-message alert assertions, error-safe negative waits, keyboard-aware submission, W3C pointer gestures, failure evidence with view-hierarchy dumps, and TypeScript strict mode.
