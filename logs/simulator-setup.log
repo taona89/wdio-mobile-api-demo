@@ -1,0 +1,27 @@
+patched UserSettings.plist
+/Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles/EffectiveUserSettings.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “EffectiveUserSettings.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles/EffectiveUserSettings.plist, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles/EffectiveUserSettings.plist, NSUnderlyingError=0x600001adc3f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})
+File Doesn't Exist, Will Create: /Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles/EffectiveUserSettings.plist
+patched EffectiveUserSettings.plist
+/Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles/PublicInfo/PublicEffectiveUserSettings.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “PublicEffectiveUserSettings.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles/PublicInfo/PublicEffectiveUserSettings.plist, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles/PublicInfo/PublicEffectiveUserSettings.plist, NSUnderlyingError=0x6000031103f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})
+File Doesn't Exist, Will Create: /Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles/PublicInfo/PublicEffectiveUserSettings.plist
+patched PublicInfo/PublicEffectiveUserSettings.plist
+/Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles:
+total 112
+drwxrwxrwx  10 runner  staff    320 Dec 22 12:59 .
+drwxrwxrwx   4 runner  staff    128 Dec 22 12:57 ..
+-rw-r--r--   1 runner  staff     42 Dec 22 12:57 AppAccessibilityParameters.plist
+-rw-r--r--   1 runner  staff     42 Dec 22 12:57 ClientTruth.plist
+-rw-r--r--   1 runner  staff    318 Dec 22 12:59 EffectiveUserSettings.plist
+-rw-r--r--   1 runner  staff  17455 Dec 22 12:58 MCSettingsEvents.plist
+-rw-r--r--   1 runner  staff     85 Dec 22 12:57 PayloadManifest.plist
+-rw-r--r--   1 runner  staff     42 Dec 22 12:57 ProfileTruth.plist
+drwxrwxrwx   5 runner  staff    160 Dec 22 12:59 PublicInfo
+-rw-r--r--   1 runner  staff  13471 Dec 22 12:59 UserSettings.plist
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/1DAC3B5B-604D-45E4-8EFE-4BD68EF20B1E/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles/Library/ConfigurationProfiles/PublicInfo:
+total 24
+drwxrwxrwx   5 runner  staff  160 Dec 22 12:59 .
+drwxrwxrwx  10 runner  staff  320 Dec 22 12:59 ..
+-rw-r--r--   1 runner  staff   98 Dec 22 12:58 MCMeta.plist
+-rw-r--r--   1 runner  staff   42 Dec 22 12:58 NamespacedUserSettings.plist
+-rw-r--r--   1 runner  staff  318 Dec 22 12:59 PublicEffectiveUserSettings.plist
