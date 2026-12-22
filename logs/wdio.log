@@ -1,0 +1,2 @@
+2026-12-22T12:53:57.542Z WARN webdriver: WebDriverError: Could not proxy command to the remote server. Original error: socket hang up when running "elements" with method "POST"
+2026-12-22T12:53:57.550Z ERROR webdriver: WebDriverError: 'POST /elements' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details when running "elements" with method "POST"
