@@ -3,6 +3,7 @@
     "version": "1.0.0",
     "private": true,
     "description": "Mobile automation (WebdriverIO + Appium) for the WebdriverIO Native Demo App and API tests (Playwright) for Restful Booker.",
+    "license": "MIT",
     "type": "module",
     "engines": {
         "node": ">=22.19.0"
